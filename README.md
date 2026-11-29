@@ -1,11 +1,13 @@
 # React Practice
 
-A collection of React exercises and small projects I'm building to practice React, improve my understanding, and learn by doing.
+A collection of React exercises and small projects I'm building to practice React, strengthen my fundamentals, and learn by building things.
 
 ## Exercises
 
-- Public Holidays App
-- More projects coming soon.
+- [Public Holidays App](#) – Fetches and displays public holidays for different countries using an API.
+- [Accordion Component](#) – A reusable accordion component with independent expand/collapse functionality.
+
+More exercises coming soon.
 
 ## Tech Stack
 
@@ -13,4 +15,4 @@ A collection of React exercises and small projects I'm building to practice Reac
 - JavaScript
 - CSS
 - APIs
-
+- TanStack React Query
