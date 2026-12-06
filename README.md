@@ -6,6 +6,7 @@ A collection of React exercises and small projects I'm building to practice Reac
 
 - [Public Holidays App](#) – Fetches and displays public holidays for different countries using an API.
 - [Accordion Component](#) – A reusable accordion component with independent expand/collapse functionality.
+- [Custom Hook for Local Storage](#) – A reusable custom hook to persist React state in the browser's local storage.
 
 More exercises coming soon.
 
@@ -16,3 +17,4 @@ More exercises coming soon.
 - CSS
 - APIs
 - TanStack React Query
+- Browser localStorage
